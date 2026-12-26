@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HalfToneLib.Tests/HalfToneLib.Tests.csproj" />
+  <Project Path="HalfToneLib/HalfToneLib.csproj" />
+</Solution>
